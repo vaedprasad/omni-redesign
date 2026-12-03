@@ -1,0 +1,16 @@
+# Build output and the raw snapshot it can be rebuilt from
+dist/
+.cache/
+
+# Local settings
+.env
+.vercel/
+
+# Dependencies and tool caches
+.venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+.DS_Store

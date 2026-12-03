@@ -1,0 +1,6 @@
+# The site generator itself (sitegen/) needs nothing beyond the standard library.
+# These are for the content tools, the tests and the linter.
+beautifulsoup4>=4.12
+lxml>=5.0
+pytest>=8.0
+ruff>=0.6
