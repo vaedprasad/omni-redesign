@@ -1,0 +1,12 @@
+{
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }]
+    }
+  ],
+  "redirects": [
+    { "source": "/afterburner", "destination": "/", "permanent": false },
+    { "source": "/afterburner/:path*", "destination": "/:path*", "permanent": false }
+  ]
+}
