@@ -1,0 +1,132 @@
+{
+  "apply_url": "https://secure.omnimilitaryloans.com/?ActionItem=PreOMLCustomerRegister&",
+  "hero": {
+    "title": "Military loans",
+    "amount": "$500 - $10,000<sup>1</sup>",
+    "tagline": "SAME-DAY FUNDING<sup>2</sup>",
+    "cta": "Get Started",
+    "disclosure": "Banking services are provided by CBW Bank N.A., Member FDIC. The Omni Financial® Debit Card is issued by CBW Bank N.A. pursuant to a license from Mastercard U.S.A. Inc.",
+    "reel": ["blueangels", "osprey", "healy", "artemis"]
+  },
+  "app": {
+    "name": "Omni Command",
+    "headline": "One App. Total Control.",
+    "closing": {
+      "title": "Get Started in Minutes",
+      "body": "Open your account, activate your card, and take command of your money — all from your phone."
+    },
+    "stores": [
+      {
+        "badge": "2026/02/google-play-1.png",
+        "href": "https://play.google.com/store/apps/details?id=com.omnicommand.pub&hl=en_US&pli=1"
+      },
+      {
+        "badge": "2026/02/footer-button2-1.png",
+        "href": "https://apps.apple.com/us/app/omni-command/id6751181659"
+      }
+    ]
+  },
+  "reviews": {
+    "title": "THE 5 STAR MILITARY LENDER",
+    "subtitle": "Rated 5 Star by Those Who Serve. Real Stories. Real Service Members."
+  },
+  "serve": {
+    "title": "Who we Serve"
+  },
+  "process": {
+    "title": "Simple &amp; Fast Loan Process",
+    "intro": "Apply with a hassle‑free application. Get personalized support from specialists who understand military life.",
+    "steps": [
+      {
+        "number": "1",
+        "title": "Apply Online",
+        "body": "Submit a quick, secure application in minutes."
+      },
+      {
+        "number": "2",
+        "title": "Fast Decision",
+        "body": "Receive a decision on your application promptly."
+      },
+      {
+        "number": "3",
+        "title": "Same-Day Funding<sup>2</sup>",
+        "body": "Start spending immediately using your Omni Debit Card."
+      }
+    ]
+  },
+  "apply": {
+    "title": "Apply the Way You Want",
+    "options": [
+      {
+        "icon": "online",
+        "title": "Online",
+        "label": "Apply Now",
+        "href": "https://secure.omnimilitaryloans.com/?ActionItem=PreOMLCustomerRegister&"
+      },
+      {
+        "icon": "call",
+        "title": "Call Us",
+        "label": "1-877-OMNI-USA",
+        "href": "tel:1-877-OMNI-USA"
+      },
+      {
+        "icon": "visit",
+        "title": "Visit Us",
+        "label": "Locations",
+        "href": "/find-a-branch/"
+      }
+    ]
+  },
+  "deposit": {
+    "title": "OMNI<br>DEPOSIT ACCOUNT<sup>3</sup>",
+    "body": "Omni Deposit Account is FDIC-insured, secure, and built for military life- so you can stay in command of your money, wherever duty takes you!",
+    "no_fees": [
+      "No Monthly<br>Fees",
+      "No Inactivity <br>Fees",
+      "No Minimum<br>Balance",
+      "No International<br> Transaction Fees"
+    ],
+    "early_pay": {
+      "label": "GET PAID UP TO",
+      "value": "5 DAYS EARLY<sup>4</sup>",
+      "body": "Stay in command of your finances with up to 5 days early pay with direct deposit of your paycheck by using your Omni account and routing numbers."
+    },
+    "facts": [
+      {
+        "icon": "vault",
+        "label": "SAFE &amp; SECURE",
+        "value": "FDIC Insurance up to $250K<sup>5</sup>"
+      },
+      {
+        "icon": "atm",
+        "label": "FREE ACCESS",
+        "value": "40,000+ ATMs<sup>6</sup>"
+      }
+    ]
+  },
+  "mission": {
+    "title": "MISSION FORWARD:<br>OUR SERVICE MEMBERS",
+    "points": [
+      { "icon": "flag", "title": "Military Friendly<br> Company" },
+      { "icon": "shield", "title": "MLA-Compliant<br>Loans" },
+      { "icon": "book", "title": "Financial Education<br>&amp; Resources" },
+      { "icon": "calendar", "title": "15-Day Satisfaction<br>Guarantee" }
+    ]
+  },
+  "closing": {
+    "title": "Get started",
+    "body": "Apply now to see how much you can qualify for.",
+    "cta": "Get Started",
+    "photo": "dawn",
+    "testimonials": [
+      {
+        "quote": "I’ve used Omni several times &amp; always had a great experience. Really helped me out in a pinch. Very professional and pleasant, fast and efficient!",
+        "name": "-Logan M."
+      },
+      {
+        "quote": "Hit a bind in our PCS and Omni Financial was able to get us approved within a few hrs with our less than perfect credit. Very relieved and thankful for everything. Highly recommend.",
+        "name": "-Sonia"
+      }
+    ]
+  }
+}
